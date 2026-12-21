@@ -1,0 +1,8 @@
+node_modules/
+pixels-mode.txt
+*.tgz
+*.log
+.env
+.env.*
+.npmrc
+viz/
