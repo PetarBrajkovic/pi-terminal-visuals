@@ -4,16 +4,19 @@ See PNGs and data structures directly in your [Pi](https://pi.dev/) conversation
 
 ![Pi displaying a PNG of sine and cosine over one cycle in Windows Terminal](assets/screenshots/inline-png.png)
 
-## Try it locally
+## Installation
 
-From the repository root, with Pi and Node.js installed:
+With [Pi](https://pi.dev/) installed, run this command in your terminal:
 
 ```sh
-npm ci --ignore-scripts
-pi -e .
+pi install npm:pi-terminal-visuals
 ```
 
-This loads the extension and its `terminal-visuals` skill for one session. To keep it installed, run `pi install .` from the same directory instead. Keep the directory in place for a local install. Use only one copy of the extension at a time.
+This installs both the extension and the `terminal-visuals` skill. No separate skill installation is needed.
+
+Start Pi, or run `/reload` in an existing session. Type `/pixels status` to check the image setting. To try a diagram without an image file, ask Pi:
+
+> Show me a linked list containing 10, 20 and 30 using Terminal Visuals.
 
 ## Show an inline PNG
 
