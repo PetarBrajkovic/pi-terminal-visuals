@@ -1,6 +1,6 @@
 {
   "name": "pi-terminal-visuals",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "MIT",
   "dependencies": {
     "@resvg/resvg-js": "2.6.2"
@@ -28,7 +28,8 @@
   "pi": {
     "extensions": [
       "./index.ts"
-    ]
+    ],
+    "image": "https://raw.githubusercontent.com/PetarBrajkovic/pi-terminal-visuals/2b00433f0775e7b8047a1198e037674b051b5d9c/assets/screenshots/inline-png.png"
   },
   "scripts": {
     "test": "node check.mjs"

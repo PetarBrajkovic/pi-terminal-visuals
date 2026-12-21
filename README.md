@@ -2,7 +2,7 @@
 
 See PNGs and data structures directly in your [Pi](https://pi.dev/) conversation. Keep the figure next to the explanation without opening a separate viewer.
 
-![Pi displaying a PNG of sine and cosine over one cycle in Windows Terminal](assets/screenshots/inline-png.png)
+![Pi displaying a PNG of sine and cosine over one cycle in Windows Terminal](https://raw.githubusercontent.com/PetarBrajkovic/pi-terminal-visuals/2b00433f0775e7b8047a1198e037674b051b5d9c/assets/screenshots/inline-png.png)
 
 ## Installation
 
@@ -32,7 +32,7 @@ Terminal Visuals **displays existing PNG files**. The plot above was created sep
 
 Use `viz-`, a lowercase slug (letters, digits and hyphens), a hyphen and a 13-digit timestamp followed by `.png`. Keep the file in that project's `viz/` folder so restored conversations can display it too.
 
-![Pi displaying a unit circle PNG with the sine and cosine of 60 degrees](assets/screenshots/unit-circle.png)
+![Pi displaying a unit circle PNG with the sine and cosine of 60 degrees](https://raw.githubusercontent.com/PetarBrajkovic/pi-terminal-visuals/2b00433f0775e7b8047a1198e037674b051b5d9c/assets/screenshots/unit-circle.png)
 
 ### Image controls
 
@@ -52,7 +52,7 @@ The bundled skill tells Pi how to write a short `viz` block. After the message f
 
 ### Binary search
 
-![Pi showing four eliminated array cells and left, middle and right pointers at indices 4, 5 and 6](assets/screenshots/binary-search.png)
+![Pi showing four eliminated array cells and left, middle and right pointers at indices 4, 5 and 6](https://raw.githubusercontent.com/PetarBrajkovic/pi-terminal-visuals/2b00433f0775e7b8047a1198e037674b051b5d9c/assets/screenshots/binary-search.png)
 
 To reproduce the array, paste this whole block into Pi, including the backticks:
 
@@ -66,7 +66,7 @@ eliminate 0:3
 
 ### B+ tree
 
-![Pi showing a B+ tree with root keys 20 and 40 and three linked leaves](assets/screenshots/bplus-tree.png)
+![Pi showing a B+ tree with root keys 20 and 40 and three linked leaves](https://raw.githubusercontent.com/PetarBrajkovic/pi-terminal-visuals/2b00433f0775e7b8047a1198e037674b051b5d9c/assets/screenshots/bplus-tree.png)
 
 ````markdown
 ```viz
@@ -77,11 +77,11 @@ native bplus 20|40
 
 ### Stack and heap
 
-![Stack pointers p and q pointing to heap values 42 and 87, with x stored directly on the stack](assets/screenshots/stack-heap.png)
+![Stack pointers p and q pointing to heap values 42 and 87, with x stored directly on the stack](https://raw.githubusercontent.com/PetarBrajkovic/pi-terminal-visuals/2b00433f0775e7b8047a1198e037674b051b5d9c/assets/screenshots/stack-heap.png)
 
 ### Floating-point bit layout
 
-![A 32-bit float split into a sign bit, eight exponent bits and 23 fraction bits](assets/screenshots/float32.png)
+![A 32-bit float split into a sign bit, eight exponent bits and 23 fraction bits](https://raw.githubusercontent.com/PetarBrajkovic/pi-terminal-visuals/2b00433f0775e7b8047a1198e037674b051b5d9c/assets/screenshots/float32.png)
 
 See the [diagram guide](programming.md) for linked lists, stack and heap layouts, queues, hash chains, grids, records and bit fields. If a diagram cannot fit, Pi keeps the original block readable. Mermaid diagrams use Pi's own renderer.
 
@@ -93,7 +93,7 @@ Screenshots are cropped from sample conversations opened in Pi 1.10.0 in Windows
 
 ## Security
 
-Use `/pixels off` to keep PNG references as text when working with unfamiliar images. If you suspect a security issue, follow the [private reporting instructions](SECURITY.md).
+Use `/pixels off` to keep PNG references as text when working with unfamiliar images. If you suspect a security issue, follow the [private reporting instructions](https://github.com/PetarBrajkovic/pi-terminal-visuals/blob/main/SECURITY.md).
 
 ## License
 
